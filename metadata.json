@@ -1,0 +1,6 @@
+{
+  "name": "Sparkfoundry",
+  "description": "An anti-blank-page creative workbench for discovering, combining, and testing fresh project, story, and product ideas when you have none.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
